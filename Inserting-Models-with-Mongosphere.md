@@ -3,7 +3,7 @@ If you don't have a model created yet or haven't read [Creating Models](https://
 
 Please also read the [Creating Mongosphere](https://github.com/ShindouMihou/Mongosphere/wiki/Creating-Mongosphere) page if you haven't since we are using the Mongosphere API to perform the tasks.
 
-## Task
+## 🖤 Task
 Our task today is to insert the model we created earlier with [Creating Models](https://github.com/ShindouMihou/Mongosphere/wiki/Creating-Models) to MongoDB by using the `MongoBase` object from [Creating Mongosphere](https://github.com/ShindouMihou/Mongosphere/wiki/Creating-Mongosphere).
 
 To speed up the explanation, think of:
