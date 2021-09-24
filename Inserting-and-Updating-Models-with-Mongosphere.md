@@ -25,3 +25,5 @@ collective.insertOrReplace(testModel, "id");
 // If you want to insert the document even if it means duplicating.
 collective.insert(testModel);
 ```
+
+There are also methods to update specific fields or insert many objects like `updateField(Model, Unique Identifier, Value)` or `insertOrReplaceMany(List<Model>, String identifier)` which are pretty self-explanatory at this point.
