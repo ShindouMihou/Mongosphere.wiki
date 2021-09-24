@@ -29,7 +29,7 @@ public class TestModel {
 }
 ```
 
-### Step 1.5(?). Guide Mongosphere to the correct values.
+### Step 1.5. Guide Mongosphere to the correct values.
 This step is optional but if the model has a variable that has a differing name on the database then this is required.
 ```java
 public class TestModel {
