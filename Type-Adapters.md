@@ -19,5 +19,6 @@ public class ATypeMongoshpereCannotUnderstand {
 
 ### Step 1. Create and Register the TypeAdapter
 ```java
-Mongosphere.addAdapter(ATypeMongoshpereCannotUnderstand.class, document -> new ATypeMongoshpereCannotUnderstand(document.getLong("time"));
+Mongosphere.addAdapter(ATypeMongoshpereCannotUnderstand.class, 
+            document -> new ATypeMongoshpereCannotUnderstand(document.getLong("time"));
 ```
