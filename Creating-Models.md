@@ -29,7 +29,7 @@ public class TestModel {
 }
 ```
 
-### Step 1.5?. Guide Mongosphere to the correct values.
+### Step 1.5(?). Guide Mongosphere to the correct values.
 This step is optional but if the model has a variable that has a differing name on the database then this is required.
 ```java
 public class TestModel {
@@ -41,7 +41,8 @@ public class TestModel {
 }
 ```
 
-### Step 2. Create the constructors.
+### Step 2(?). Create the constructors.
+This is optional and you can have a model without any constructors and Mongosphere will still work but our specifications mentioned having two constructors which we will follow accordingly.
 ```java
 public class TestModel {
 
@@ -62,7 +63,7 @@ public class TestModel {
 }
 ```
 
-### Step 3?. Specify the constructor Mongosphere should use.
+### Step 3(?). Specify the constructor Mongosphere should use.
 This step is optional but required if you have constructors like this example.
 ```java
 public class TestModel {
