@@ -41,6 +41,8 @@ public class TestModel {
 }
 ```
 
+## The steps after here are purely optional if you don't have a constructor.
+
 ### Step 2(?). Create the constructors.
 This is optional and you can have a model without any constructors and Mongosphere will still work but our specifications mentioned having two constructors which we will follow accordingly.
 ```java
