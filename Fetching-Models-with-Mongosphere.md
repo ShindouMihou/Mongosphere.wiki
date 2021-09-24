@@ -1,4 +1,4 @@
-## ⭐ Updating Models with Mongosphere
+## ⭐ Fetching Models with Mongosphere
 If you don't have a model created yet or haven't read [Creating Models](https://github.com/ShindouMihou/Mongosphere/wiki/Creating-Models) then please have a read at it first since that page is important for understanding how this works.
 
 Please also read the [Creating Mongosphere](https://github.com/ShindouMihou/Mongosphere/wiki/Creating-Mongosphere) page if you haven't since we are using the Mongosphere API to perform the tasks.
