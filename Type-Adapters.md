@@ -18,6 +18,7 @@ public class ATypeMongoshpereCannotUnderstand {
 ```
 
 ### Step 1. Create and Register the TypeAdapter
+Yes, there is only one step that you need because Java 1.8 supports Lambdas and Functional Interfaces otherwise you'd be creating anonymous classes.
 ```java
 Mongosphere.addAdapter(ATypeMongoshpereCannotUnderstand.class, 
             document -> new ATypeMongoshpereCannotUnderstand(document.getLong("time"));
